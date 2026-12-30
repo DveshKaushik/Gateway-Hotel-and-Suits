@@ -62,3 +62,7 @@ Works on any platform that supports Next.js, for example:
 For a fully static export (no Node server), add `output: 'export'` to `next.config.mjs`.
 
 
+
+currently live at "https://gateway-hotel-and-suits.firebaseapp.com/"
+
+
