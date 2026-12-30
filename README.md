@@ -63,6 +63,5 @@ For a fully static export (no Node server), add `output: 'export'` to `next.conf
 
 
 
-currently live at "https://gateway-hotel-and-suits.firebaseapp.com/"
-
+currently live at "https://gateway-hotel-and-suits.web.app/"
 
